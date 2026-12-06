@@ -1,0 +1,30 @@
+name: Update Pokemon GO events
+
+on:
+  schedule:
+    # GitHub schedules use UTC. 15:00 UTC = 8:00 AM Pacific (daylight time).
+    # In winter (standard time) this runs at 7:00 AM Pacific; change to "0 16 * * *" for 8:00 AM.
+    - cron: "0 15 * * *"
+  workflow_dispatch: {}   # lets you click "Run workflow" manually to test it
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Download latest Pokemon GO events
+        run: |
+          curl -fsSL "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.json" -o pogo.json
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pogo.json
+          git diff --staged --quiet || git commit -m "Daily Pokemon GO update"
+          git push
