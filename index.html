@@ -13,6 +13,7 @@
     --text: #1d2733;
     --muted: #6b7785;
     --iv: #0e8a7d;
+    --sch: #7b3fa0;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -75,9 +76,15 @@
     color: #fff;
     padding: 14px 24px;
     flex-shrink: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
   }
   header h1 { font-size: 22px; }
   header p { font-size: 13px; opacity: .8; margin-top: 2px; }
+  #stamp { font-size: 12px; opacity: .85; }
 
   .layout { flex: 1; display: flex; min-height: 0; }
 
@@ -131,6 +138,10 @@
 
   .sub-head { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); margin: 18px 0 8px; }
 
+  /* Two-column split: jobs (left, larger) + scholarships (right) */
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+  .split > section { min-width: 0; }
+
   .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
   .chip {
     border: 1px solid #c5ced8;
@@ -141,6 +152,7 @@
     cursor: pointer;
   }
   .chip.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .sch-section .chip.active { background: var(--sch); border-color: var(--sch); }
 
   .quick-links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
   .quick-links a {
@@ -153,8 +165,9 @@
     border-radius: 8px;
   }
   .quick-links a:hover { filter: brightness(.95); }
+  .sch-section .quick-links a { background: #e9dcf3; color: #3a1a52; }
 
-  .jobs { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .jobs { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
   .job {
     background: var(--card);
     border-radius: 10px;
@@ -176,12 +189,17 @@
     border-radius: 4px;
     margin-bottom: 8px;
   }
+  .sch-section .job .tag { background: #f1e6f9; color: var(--sch); }
   .job h3 { font-size: 16px; margin-bottom: 4px; }
   .job p { font-size: 13px; color: var(--muted); }
   .job .loc { margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--iv); }
+  .sch-section .job .loc { color: var(--sch); }
 
   footer { margin-top: 30px; font-size: 12px; color: var(--muted); }
 
+  @media (max-width: 1100px) {
+    .split { grid-template-columns: 1fr; }
+  }
   @media (max-width: 800px) {
     .layout { flex-direction: column; overflow-y: auto; }
     aside { width: 100%; min-width: 0; max-height: 50vh; flex-direction: row; }
@@ -200,8 +218,11 @@
 </div>
 
 <header>
-  <h1>My Community Hub</h1>
-  <p>Isla Vista • UCSB • Careers • Pokémon GO</p>
+  <div>
+    <h1>My Community Hub</h1>
+    <p>Isla Vista • UCSB • Careers • Scholarships • Pokémon GO</p>
+  </div>
+  <div id="stamp"></div>
 </header>
 
 <div class="layout">
@@ -218,214 +239,29 @@
     </div>
   </aside>
 
-  <!-- MAIN: JOBS -->
+  <!-- MAIN -->
   <main>
-    <div class="section-head">
-      <h2>Jobs &amp; Internships</h2>
-      <span>Communication + Data Science • Sports social media focus</span>
-    </div>
+    <div class="split">
 
-    <div class="sub-head">Job Boards</div>
-    <div class="quick-links" id="quickLinks"></div>
+      <!-- JOBS -->
+      <section>
+        <div class="section-head">
+          <h2>Jobs &amp; Internships</h2>
+          <span>Comm + Data Science • Sports social media focus</span>
+        </div>
 
-    <div class="sub-head">Dream Employers: Sports Social Media &amp; Broadcasting</div>
-    <div class="quick-links" id="employerLinks"></div>
+        <div class="sub-head">Job Boards</div>
+        <div class="quick-links" id="quickLinks"></div>
 
-    <div class="sub-head">Listings</div>
-    <div class="filters" id="filters"></div>
-    <div class="jobs" id="jobs"></div>
+        <div class="sub-head">Dream Employers: Sports Social Media &amp; Broadcasting</div>
+        <div class="quick-links" id="employerLinks"></div>
 
-    <footer>Listings link to live search pages, so results are always current. Edit the data arrays in the code (or ask me) to update.</footer>
-  </main>
-</div>
+        <div class="sub-head">Listings</div>
+        <div class="filters" id="filters"></div>
+        <div class="jobs" id="jobs"></div>
+      </section>
 
-<script>
-/* =====================================================
-   EDIT YOUR CONTENT HERE
-   Each list is easy to change: just add/remove lines.
-   ===================================================== */
-
-// ---------- ISLA VISTA (top half of sidebar) ----------
-const ivEvents = [
-  { date: "Weekly", name: "Isla Vista Farmers Market", meta: "Embarcadero del Mar • Check the market's page for hours", url: "https://www.sbfarmersmarket.org/" },
-  { date: "Live Calendar", name: "Isla Vista Events on Eventbrite", meta: "Search all upcoming IV events", url: "https://www.eventbrite.com/d/ca--isla-vista/events/" },
-  { date: "Live Calendar", name: "Isla Vista Music & Nightlife", meta: "Concerts, DJs, open mics", url: "https://www.eventbrite.com/d/ca--isla-vista/music/" },
-  { date: "Volunteer", name: "Isla Vista Community Volunteer Events", meta: "Beach cleanups & service days", url: "https://www.eventbrite.com/d/ca--isla-vista/community/" },
-  { date: "Local Gov", name: "IV Community Services District", meta: "Meetings, news & updates", url: "https://www.ivcsd.org/" },
-  { date: "Parks", name: "Isla Vista Recreation & Park District", meta: "Community events & programs", url: "https://www.ivrpd.org/" },
-  { date: "Culture", name: "Isla Vista Arts & Community", meta: "Local art, murals & shows", url: "https://www.islavistaarts.org/" },
-  { date: "Live Music", name: "Santa Barbara Concerts (Songkick)", meta: "Shows near campus", url: "https://www.songkick.com/metro-areas/17835-us-santa-barbara" },
-  { date: "Big Event", name: "Santa Barbara Bowl", meta: "Major concerts, 15 min away", url: "https://sbbowl.com/" },
-  { date: "Big Event", name: "Old Spanish Days Fiesta", meta: "Santa Barbara's biggest annual festival", url: "https://www.oldspanishdays-fiesta.org/" },
-  { date: "Big Event", name: "Santa Barbara International Film Festival", meta: "Annual film fest downtown", url: "https://sbiff.org/" },
-  { date: "Nearby", name: "Goleta Events Calendar", meta: "Neighboring city events", url: "https://www.cityofgoleta.org/" }
-];
-
-// ---------- UCSB (bottom half of sidebar) ----------
-const ucsbEvents = [
-  { date: "Campus Calendar", name: "UCSB Events Calendar", meta: "All campus events", url: "https://www.ucsb.edu/events" },
-  { date: "Clubs", name: "Gaucho Clubs on Engage", meta: "Find & join 500+ student orgs", url: "https://ucsb.campuslabs.com/engage/" },
-  { date: "Athletics", name: "Gauchos Athletics Schedule", meta: "Games, scores & tickets", url: "https://ucsbgauchos.com/" },
-  { date: "Student Gov", name: "Associated Students (A.S.) Events", meta: "Concerts & campus programs", url: "https://as.ucsb.edu/" },
-  { date: "Radio", name: "KCSB 91.9 FM Student Radio", meta: "Great for broadcasting experience", url: "https://kcsb.org/" },
-  { date: "Media", name: "The Daily Nexus", meta: "Student newspaper, join the staff", url: "https://dailynexus.com/" },
-  { date: "Careers", name: "UCSB Career Services Events", meta: "Workshops & career fairs", url: "https://career.ucsb.edu/" },
-  { date: "Arts", name: "Arts & Lectures", meta: "Speakers, concerts & shows", url: "https://artsandlectures.sa.ucsb.edu/" },
-  { date: "Wellness", name: "Recreation Center Programs", meta: "Fitness & intramurals", url: "https://recreation.ucsb.edu/" },
-  { date: "Club", name: "Gaucho Sports Broadcasting & Media", meta: "Search Engage for sports media clubs", url: "https://ucsb.campuslabs.com/engage/organizations" },
-  { date: "Club", name: "Data Science Student Club", meta: "Search Engage for data and tech clubs", url: "https://ucsb.campuslabs.com/engage/organizations" },
-  { date: "Dept", name: "Communication Department Events", meta: "Talks and department news", url: "https://www.comm.ucsb.edu/" },
-  { date: "Dept", name: "Statistics & Data Science Events", meta: "Seminars and workshops", url: "https://www.pstat.ucsb.edu/" }
-];
-
-// ---------- JOB BOARDS (gold buttons) ----------
-const quickLinks = [
-  { name: "Handshake (UCSB)", url: "https://ucsb.joinhandshake.com/" },
-  { name: "LinkedIn Jobs", url: "https://www.linkedin.com/jobs/" },
-  { name: "Indeed", url: "https://www.indeed.com/" },
-  { name: "TeamWork Online (Sports)", url: "https://www.teamworkonline.com/" },
-  { name: "WorkInSports", url: "https://www.workinsports.com/" },
-  { name: "Glassdoor", url: "https://www.glassdoor.com/" },
-  { name: "Wellfound (Startups)", url: "https://wellfound.com/" },
-  { name: "Internships.com", url: "https://www.internships.com/" }
-];
-
-// ---------- DREAM EMPLOYERS (sports / media) ----------
-const employerLinks = [
-  { name: "ESPN Careers", url: "https://jobs.disneycareers.com/espn" },
-  { name: "Bleacher Report", url: "https://bleacherreport.com/careers" },
-  { name: "NBA Careers", url: "https://careers.nba.com/" },
-  { name: "NFL Careers", url: "https://www.nfl.com/careers/" },
-  { name: "MLB Careers", url: "https://www.mlb.com/careers" },
-  { name: "Sacramento Kings", url: "https://www.nba.com/kings/careers" },
-  { name: "SF Giants", url: "https://www.mlb.com/giants/careers" },
-  { name: "SF 49ers", url: "https://www.49ers.com/team/careers/" },
-  { name: "Oakland Athletics", url: "https://www.mlb.com/athletics/careers" },
-  { name: "Golden State Warriors", url: "https://www.nba.com/warriors/careers" },
-  { name: "LA Lakers / Clippers", url: "https://www.teamworkonline.com/basketball-jobs" },
-  { name: "Fox Sports Careers", url: "https://www.foxcareers.com/" },
-  { name: "Bally / Main Event Sports Media", url: "https://www.teamworkonline.com/jobs-in-sports" },
-  { name: "Overtime (Sports Media)", url: "https://www.overtime.tv/careers" },
-  { name: "Barstool Sports", url: "https://www.barstoolsports.com/careers" },
-  { name: "Pac-12 / Big West Conference", url: "https://bigwest.org/" }
-];
-
-// ---------- JOB LISTINGS ----------
-const jobs = [
-  // Sports social media
-  { cat: "Sports Social Media", title: "Social Media Intern, Sports Teams", desc: "Content creation, game-day coverage, and analytics for pro and college teams.", loc: "Remote / Various", url: "https://www.linkedin.com/jobs/search/?keywords=sports%20social%20media%20intern" },
-  { cat: "Sports Social Media", title: "Digital Content Intern, Sports Broadcasting", desc: "Support broadcast and digital teams with highlights, clips, and social posts.", loc: "Remote / Various", url: "https://www.teamworkonline.com/jobs-in-sports" },
-  { cat: "Sports Social Media", title: "Gauchos Athletics Social Media", desc: "Campus-based way to cover UCSB athletics. Check Handshake and the athletics site.", loc: "Santa Barbara, CA", url: "https://ucsbgauchos.com/" },
-  { cat: "Sports Social Media", title: "Sports Video / Highlights Editor Intern", desc: "Short-form video editing for TikTok, Reels, and YouTube.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=sports%20video%20editor%20intern" },
-  { cat: "Sports Social Media", title: "Esports & Gaming Social Media", desc: "Social and community roles with esports orgs. A good fit for a gamer's eye.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=esports%20social%20media" },
-  { cat: "Sports Social Media", title: "Broadcast / Production Assistant, Sports", desc: "Entry-level production and game-day broadcast crew roles.", loc: "Various", url: "https://www.workinsports.com/" },
-
-  // Data science
-  { cat: "Data Science", title: "Sports Analytics Intern", desc: "Combine data science with sports performance and fan engagement data.", loc: "Remote / Various", url: "https://www.linkedin.com/jobs/search/?keywords=sports%20analytics%20intern" },
-  { cat: "Data Science", title: "Data Science Intern", desc: "Entry-level and internship roles across industries.", loc: "Remote / Various", url: "https://ucsb.joinhandshake.com/" },
-  { cat: "Data Science", title: "Social Media Analytics Intern", desc: "Where communication meets data: audience insights and engagement reporting.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=social%20media%20analytics%20intern" },
-  { cat: "Data Science", title: "Data Analyst, Entry Level", desc: "SQL, Python, and dashboards for entry-level analyst roles.", loc: "Remote / Various", url: "https://www.indeed.com/jobs?q=entry+level+data+analyst" },
-
-  // Communication
-  { cat: "Communication", title: "Communications / PR Intern", desc: "Writing, media relations, and campaign work for companies and nonprofits.", loc: "Santa Barbara, CA", url: "https://www.indeed.com/jobs?q=communications+intern&l=Santa+Barbara%2C+CA" },
-  { cat: "Communication", title: "Marketing & Social Media Coordinator", desc: "Part-time and internship roles managing brand social accounts.", loc: "Remote", url: "https://www.indeed.com/jobs?q=social+media+intern&l=Remote" },
-  { cat: "Communication", title: "Content Writer / Copywriting Intern", desc: "Blog, newsletter, and social copy for brands.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=content%20writer%20intern&f_WT=2" },
-  { cat: "Communication", title: "Santa Barbara Marketing & Comms Jobs", desc: "Local roles near campus. Good for part-time work during the school year.", loc: "Santa Barbara / Goleta", url: "https://www.indeed.com/jobs?q=marketing+communications&l=Goleta%2C+CA" },
-
-  // Rocklin / Sacramento
-  { cat: "Rocklin / Sacramento", title: "Marketing & Social Media Internships, Rocklin", desc: "Local opportunities near home for summer or breaks.", loc: "Rocklin, CA", url: "https://www.indeed.com/jobs?q=marketing+intern&l=Rocklin%2C+CA" },
-  { cat: "Rocklin / Sacramento", title: "Sacramento Kings & Golden 1 Center", desc: "Sports and entertainment roles in the Sacramento area.", loc: "Sacramento, CA", url: "https://www.linkedin.com/jobs/search/?keywords=sports%20intern&location=Sacramento%2C%20California" },
-  { cat: "Rocklin / Sacramento", title: "Sacramento River Cats (MiLB)", desc: "Minor league baseball social, media, and game-day internships.", loc: "West Sacramento, CA", url: "https://www.milb.com/sacramento/team/careers" },
-  { cat: "Rocklin / Sacramento", title: "Sacramento Republic FC", desc: "Soccer club roles in media, marketing, and social.", loc: "Sacramento, CA", url: "https://www.sacrepublicfc.com/" },
-  { cat: "Rocklin / Sacramento", title: "Roseville / Rocklin Local Jobs", desc: "Part-time and summer work close to home.", loc: "Roseville / Rocklin, CA", url: "https://www.indeed.com/jobs?q=social+media&l=Roseville%2C+CA" },
-  { cat: "Rocklin / Sacramento", title: "Sacramento Tech & Data Roles", desc: "Data and tech internships in the Sacramento region.", loc: "Sacramento, CA", url: "https://www.linkedin.com/jobs/search/?keywords=data%20intern&location=Sacramento%2C%20California" },
-
-  // Remote
-  { cat: "Remote", title: "Remote Social Media Internships", desc: "Work from anywhere. Great for fitting around your class schedule.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=social%20media%20intern&f_WT=2" },
-  { cat: "Remote", title: "Remote Data / Analytics Internships", desc: "Remote-friendly analytics and data roles for students.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=data%20intern&f_WT=2" },
-  { cat: "Remote", title: "Remote Sports Media Roles", desc: "Sports content, writing, and social roles you can do from anywhere.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=sports%20media&f_WT=2" },
-  { cat: "Remote", title: "Remote Community Manager (Gaming / Fandom)", desc: "Moderate and grow online communities. Pokémon GO fans would be a natural fit.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=community%20manager&f_WT=2" },
-  { cat: "Remote", title: "Remote Internships on Handshake", desc: "Filter Handshake by remote and internship to see roles posted for UCSB students.", loc: "Remote", url: "https://ucsb.joinhandshake.com/" }
-];
-
-// ---------- POKEMON GO TICKER ----------
-const pogo = [
-  { text: "🔴 Current Events & Raids", url: "https://leekduck.com/events/" },
-  { text: "⭐ Community Day Info", url: "https://leekduck.com/communityday/" },
-  { text: "⚔️ Current Raid Bosses", url: "https://leekduck.com/boss/" },
-  { text: "🥚 Egg Hatch Pools", url: "https://leekduck.com/eggs/" },
-  { text: "🔥 Research & Rewards", url: "https://leekduck.com/research/" },
-  { text: "🏆 GO Battle League", url: "https://leekduck.com/events/" },
-  { text: "🌟 Shiny Pokémon List", url: "https://leekduck.com/shiny/" },
-  { text: "🎟️ Pokémon GO Fest & Special Events", url: "https://pokemongolive.com/en/events/" },
-  { text: "📰 Official Pokémon GO News", url: "https://pokemongolive.com/en/post/" },
-  { text: "🌍 Pokémon GO Live Blog", url: "https://pokemongolive.com/" },
-  { text: "🗺️ Nearby Raids & Community Map", url: "https://thesilphroad.com/" },
-  { text: "📅 Next Spotlight Hour", url: "https://leekduck.com/events/" }
-];
-
-/* =====================================================
-   RENDERING CODE (you shouldn't need to edit below)
-   ===================================================== */
-
-function renderEvents(list, containerId) {
-  const el = document.getElementById(containerId);
-  el.innerHTML = list.map(e => `
-    <a class="event" href="${e.url}" target="_blank" rel="noopener">
-      <div class="date">${e.date}</div>
-      <div class="name">${e.name}</div>
-      <div class="meta">${e.meta}</div>
-    </a>`).join("");
-}
-
-function renderTicker() {
-  const html = pogo.map(p => `<a href="${p.url}" target="_blank" rel="noopener">${p.text}</a>`).join("");
-  // Duplicate the content so the scroll loops seamlessly
-  document.getElementById("ticker").innerHTML = html + html;
-}
-
-function renderLinkButtons(list, containerId) {
-  document.getElementById(containerId).innerHTML = list
-    .map(l => `<a href="${l.url}" target="_blank" rel="noopener">${l.name}</a>`).join("");
-}
-
-let activeFilter = "All";
-
-function renderFilters() {
-  const cats = ["All", ...new Set(jobs.map(j => j.cat))];
-  const el = document.getElementById("filters");
-  el.innerHTML = cats.map(c =>
-    `<button class="chip ${c === activeFilter ? "active" : ""}" data-cat="${c}">${c}</button>`
-  ).join("");
-  el.querySelectorAll(".chip").forEach(btn => {
-    btn.addEventListener("click", () => {
-      activeFilter = btn.dataset.cat;
-      renderFilters();
-      renderJobs();
-    });
-  });
-}
-
-function renderJobs() {
-  const list = activeFilter === "All" ? jobs : jobs.filter(j => j.cat === activeFilter);
-  document.getElementById("jobs").innerHTML = list.map(j => `
-    <a class="job" href="${j.url}" target="_blank" rel="noopener">
-      <span class="tag">${j.cat}</span>
-      <h3>${j.title}</h3>
-      <p>${j.desc}</p>
-      <div class="loc">📍 ${j.loc}</div>
-    </a>`).join("");
-}
-
-// Initial render
-renderEvents(ivEvents, "ivEvents");
-renderEvents(ucsbEvents, "ucsbEvents");
-renderTicker();
-renderLinkButtons(quickLinks, "quickLinks");
-renderLinkButtons(employerLinks, "employerLinks");
-renderFilters();
-renderJobs();
-</script>
-
-</body>
-</html>
+      <!-- SCHOLARSHIPS -->
+      <section class="sch-section">
+        <div class="section-head">
+          <h2>Scholarships</
