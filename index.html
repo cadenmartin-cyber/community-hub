@@ -54,7 +54,7 @@
     align-items: center;
     height: 100%;
     white-space: nowrap;
-    animation: scroll 70s linear infinite;
+    animation: scroll 80s linear infinite;
   }
   .ticker:hover .ticker-content { animation-play-state: paused; }
   .ticker-content a {
@@ -70,7 +70,7 @@
     to { transform: translateX(-50%); }
   }
 
-  /* ---------- Layout ---------- */
+  /* ---------- Header ---------- */
   header {
     background: var(--navy);
     color: #fff;
@@ -84,7 +84,7 @@
   }
   header h1 { font-size: 22px; }
   header p { font-size: 13px; opacity: .8; margin-top: 2px; }
-  #stamp { font-size: 12px; opacity: .85; }
+  #stamp { font-size: 12px; opacity: .9; text-align: right; }
 
   .layout { flex: 1; display: flex; min-height: 0; }
 
@@ -97,20 +97,9 @@
     display: flex;
     flex-direction: column;
   }
-  .side-half {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    min-height: 0;
-  }
+  .side-half { flex: 1; display: flex; flex-direction: column; min-height: 0; }
   .side-half + .side-half { border-top: 3px solid var(--gold); }
-  .side-title {
-    padding: 10px 14px;
-    font-weight: 700;
-    font-size: 14px;
-    color: #fff;
-    flex-shrink: 0;
-  }
+  .side-title { padding: 10px 14px; font-weight: 700; font-size: 14px; color: #fff; flex-shrink: 0; }
   .iv .side-title { background: var(--iv); }
   .ucsb .side-title { background: var(--navy); }
   .side-scroll { overflow-y: auto; flex: 1; padding: 8px; }
@@ -134,23 +123,16 @@
   main { flex: 1; overflow-y: auto; padding: 24px; }
   .section-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; flex-wrap: wrap; }
   .section-head h2 { font-size: 22px; color: var(--navy); }
+  .sch-section .section-head h2 { color: var(--sch); }
   .section-head span { font-size: 13px; color: var(--muted); }
-
   .sub-head { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); margin: 18px 0 8px; }
 
-  /* Two-column split: jobs (left, larger) + scholarships (right) */
+  /* Jobs (left) and scholarships (right) split the main area 50/50 */
   .split { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
   .split > section { min-width: 0; }
 
   .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
-  .chip {
-    border: 1px solid #c5ced8;
-    background: #fff;
-    border-radius: 20px;
-    padding: 6px 14px;
-    font-size: 13px;
-    cursor: pointer;
-  }
+  .chip { border: 1px solid #c5ced8; background: #fff; border-radius: 20px; padding: 6px 14px; font-size: 13px; cursor: pointer; }
   .chip.active { background: var(--navy); color: #fff; border-color: var(--navy); }
   .sch-section .chip.active { background: var(--sch); border-color: var(--sch); }
 
@@ -179,27 +161,17 @@
     transition: box-shadow .15s;
   }
   .job:hover { box-shadow: 0 4px 14px rgba(0,0,0,.12); }
-  .job .tag {
-    display: inline-block;
-    font-size: 11px;
-    font-weight: 700;
-    background: #e8f1f8;
-    color: var(--navy);
-    padding: 3px 8px;
-    border-radius: 4px;
-    margin-bottom: 8px;
-  }
+  .job .tag { display: inline-block; font-size: 11px; font-weight: 700; background: #e8f1f8; color: var(--navy); padding: 3px 8px; border-radius: 4px; margin-bottom: 8px; }
   .sch-section .job .tag { background: #f1e6f9; color: var(--sch); }
   .job h3 { font-size: 16px; margin-bottom: 4px; }
   .job p { font-size: 13px; color: var(--muted); }
   .job .loc { margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--iv); }
   .sch-section .job .loc { color: var(--sch); }
+  .job .badge { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 4px; background: #fde8e8; color: #b42318; }
 
-  footer { margin-top: 30px; font-size: 12px; color: var(--muted); }
+  footer { margin-top: 30px; font-size: 12px; color: var(--muted); line-height: 1.5; }
 
-  @media (max-width: 1100px) {
-    .split { grid-template-columns: 1fr; }
-  }
+  @media (max-width: 1100px) { .split { grid-template-columns: 1fr; } }
   @media (max-width: 800px) {
     .layout { flex-direction: column; overflow-y: auto; }
     aside { width: 100%; min-width: 0; max-height: 50vh; flex-direction: row; }
@@ -253,7 +225,7 @@
         <div class="sub-head">Job Boards</div>
         <div class="quick-links" id="quickLinks"></div>
 
-        <div class="sub-head">Dream Employers: Sports Social Media &amp; Broadcasting</div>
+        <div class="sub-head">Dream Employers: Sports &amp; Media</div>
         <div class="quick-links" id="employerLinks"></div>
 
         <div class="sub-head">Listings</div>
@@ -264,4 +236,348 @@
       <!-- SCHOLARSHIPS -->
       <section class="sch-section">
         <div class="section-head">
-          <h2>Scholarships</
+          <h2>Scholarships</h2>
+          <span>Even loose connections are worth a shot</span>
+        </div>
+
+        <div class="sub-head">Scholarship Search Engines</div>
+        <div class="quick-links" id="schLinks"></div>
+
+        <div class="sub-head">Listings</div>
+        <div class="filters" id="schFilters"></div>
+        <div class="jobs" id="schList"></div>
+      </section>
+
+    </div>
+
+    <footer>
+      Jobs, events, and scholarships link to live pages or search results, so what you see after clicking is current.
+      Scholarship amounts, eligibility, and deadlines change every year: verify each one on the official site before applying.
+      The Pokémon GO banner refreshes itself from <code>pogo.json</code> (updated daily at 8am by GitHub Actions) or a live feed, and falls back to static links.
+    </footer>
+  </main>
+</div>
+
+<script>
+/* =====================================================
+   EDIT YOUR CONTENT HERE
+   Each list is easy to change: just add/remove lines.
+   ===================================================== */
+
+// ---------- ISLA VISTA (top half of sidebar) ----------
+const ivEvents = [
+  { date: "Weekly", name: "Isla Vista Farmers Market", meta: "Embarcadero del Mar • Check the market's page for hours", url: "https://www.sbfarmersmarket.org/" },
+  { date: "Live Calendar", name: "Isla Vista Events on Eventbrite", meta: "Search all upcoming IV events", url: "https://www.eventbrite.com/d/ca--isla-vista/events/" },
+  { date: "Live Calendar", name: "Isla Vista Music & Nightlife", meta: "Concerts, DJs, open mics", url: "https://www.eventbrite.com/d/ca--isla-vista/music/" },
+  { date: "Volunteer", name: "Isla Vista Community Volunteer Events", meta: "Beach cleanups & service days", url: "https://www.eventbrite.com/d/ca--isla-vista/community/" },
+  { date: "Local Gov", name: "IV Community Services District", meta: "Meetings, news & updates", url: "https://www.ivcsd.org/" },
+  { date: "Parks", name: "Isla Vista Recreation & Park District", meta: "Community events & programs", url: "https://www.ivrpd.org/" },
+  { date: "Culture", name: "Isla Vista Arts & Community", meta: "Local art, murals & shows", url: "https://www.islavistaarts.org/" },
+  { date: "Live Music", name: "Santa Barbara Concerts (Songkick)", meta: "Shows near campus", url: "https://www.songkick.com/metro-areas/17835-us-santa-barbara" },
+  { date: "Big Event", name: "Santa Barbara Bowl", meta: "Major concerts, 15 min away", url: "https://sbbowl.com/" },
+  { date: "Big Event", name: "Old Spanish Days Fiesta", meta: "Santa Barbara's biggest annual festival", url: "https://www.oldspanishdays-fiesta.org/" },
+  { date: "Big Event", name: "Santa Barbara International Film Festival", meta: "Annual film fest downtown", url: "https://sbiff.org/" },
+  { date: "Nearby", name: "Goleta Events Calendar", meta: "Neighboring city events", url: "https://www.cityofgoleta.org/" }
+];
+
+// ---------- UCSB (bottom half of sidebar) ----------
+const ucsbEvents = [
+  { date: "Campus Calendar", name: "UCSB Events Calendar", meta: "All campus events", url: "https://www.ucsb.edu/events" },
+  { date: "Clubs", name: "Gaucho Clubs on Engage", meta: "Find & join 500+ student orgs", url: "https://ucsb.campuslabs.com/engage/" },
+  { date: "Athletics", name: "Gauchos Athletics Schedule", meta: "Games, scores & tickets", url: "https://ucsbgauchos.com/" },
+  { date: "Student Gov", name: "Associated Students (A.S.) Events", meta: "Concerts & campus programs", url: "https://as.ucsb.edu/" },
+  { date: "Radio", name: "KCSB 91.9 FM Student Radio", meta: "Great for broadcasting experience", url: "https://kcsb.org/" },
+  { date: "Media", name: "The Daily Nexus", meta: "Student newspaper, join the staff", url: "https://dailynexus.com/" },
+  { date: "Careers", name: "UCSB Career Services Events", meta: "Workshops & career fairs", url: "https://career.ucsb.edu/" },
+  { date: "Arts", name: "Arts & Lectures", meta: "Speakers, concerts & shows", url: "https://artsandlectures.sa.ucsb.edu/" },
+  { date: "Wellness", name: "Recreation Center Programs", meta: "Fitness & intramurals", url: "https://recreation.ucsb.edu/" },
+  { date: "Club", name: "Sports Media & Broadcasting Clubs", meta: "Search Engage for sports media clubs", url: "https://ucsb.campuslabs.com/engage/organizations" },
+  { date: "Club", name: "Data Science & Tech Clubs", meta: "Search Engage for data and tech clubs", url: "https://ucsb.campuslabs.com/engage/organizations" },
+  { date: "Dept", name: "Communication Department Events", meta: "Talks and department news", url: "https://www.comm.ucsb.edu/" },
+  { date: "Dept", name: "Statistics & Data Science Events", meta: "Seminars and workshops", url: "https://www.pstat.ucsb.edu/" }
+];
+
+// ---------- JOB BOARDS (gold buttons) ----------
+const quickLinks = [
+  { name: "Handshake (UCSB)", url: "https://ucsb.joinhandshake.com/" },
+  { name: "LinkedIn Jobs", url: "https://www.linkedin.com/jobs/" },
+  { name: "Indeed", url: "https://www.indeed.com/" },
+  { name: "TeamWork Online (Sports)", url: "https://www.teamworkonline.com/" },
+  { name: "WorkInSports", url: "https://www.workinsports.com/" },
+  { name: "Glassdoor", url: "https://www.glassdoor.com/" },
+  { name: "Wellfound (Startups)", url: "https://wellfound.com/" },
+  { name: "Internships.com", url: "https://www.internships.com/" }
+];
+
+// ---------- DREAM EMPLOYERS ----------
+const employerLinks = [
+  { name: "ESPN Careers", url: "https://jobs.disneycareers.com/espn" },
+  { name: "Bleacher Report", url: "https://bleacherreport.com/careers" },
+  { name: "NBA Careers", url: "https://careers.nba.com/" },
+  { name: "NFL Careers", url: "https://www.nfl.com/careers/" },
+  { name: "MLB Careers", url: "https://www.mlb.com/careers" },
+  { name: "Sacramento Kings", url: "https://www.nba.com/kings/careers" },
+  { name: "SF Giants", url: "https://www.mlb.com/giants/careers" },
+  { name: "SF 49ers", url: "https://www.49ers.com/team/careers/" },
+  { name: "Oakland Athletics", url: "https://www.mlb.com/athletics/careers" },
+  { name: "Golden State Warriors", url: "https://www.nba.com/warriors/careers" },
+  { name: "LA Lakers / Clippers", url: "https://www.teamworkonline.com/basketball-jobs" },
+  { name: "Fox Sports Careers", url: "https://www.foxcareers.com/" },
+  { name: "Overtime (Sports Media)", url: "https://www.overtime.tv/careers" },
+  { name: "Barstool Sports", url: "https://www.barstoolsports.com/careers" },
+  { name: "Big West Conference", url: "https://bigwest.org/" }
+];
+
+// ---------- JOB LISTINGS ----------
+const jobs = [
+  // Sports social media
+  { cat: "Sports Social Media", title: "Social Media Intern, Sports Teams", desc: "Content creation, game-day coverage, and analytics for pro and college teams.", loc: "Remote / Various", url: "https://www.linkedin.com/jobs/search/?keywords=sports%20social%20media%20intern" },
+  { cat: "Sports Social Media", title: "Digital Content Intern, Sports Broadcasting", desc: "Support broadcast and digital teams with highlights, clips, and social posts.", loc: "Remote / Various", url: "https://www.teamworkonline.com/jobs-in-sports" },
+  { cat: "Sports Social Media", title: "Gauchos Athletics Social Media", desc: "Campus-based way to cover UCSB athletics. Check Handshake and the athletics site.", loc: "Santa Barbara, CA", url: "https://ucsbgauchos.com/" },
+  { cat: "Sports Social Media", title: "Sports Video / Highlights Editor Intern", desc: "Short-form video editing for TikTok, Reels, and YouTube.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=sports%20video%20editor%20intern" },
+  { cat: "Sports Social Media", title: "Esports & Gaming Social Media", desc: "Social and community roles with esports orgs.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=esports%20social%20media" },
+  { cat: "Sports Social Media", title: "Broadcast / Production Assistant, Sports", desc: "Entry-level production and game-day broadcast crew roles.", loc: "Various", url: "https://www.workinsports.com/" },
+
+  // Data science
+  { cat: "Data Science", title: "Sports Analytics Intern", desc: "Combine data science with sports performance and fan engagement data.", loc: "Remote / Various", url: "https://www.linkedin.com/jobs/search/?keywords=sports%20analytics%20intern" },
+  { cat: "Data Science", title: "Data Science Intern", desc: "Entry-level and internship roles across industries.", loc: "Remote / Various", url: "https://ucsb.joinhandshake.com/" },
+  { cat: "Data Science", title: "Social Media Analytics Intern", desc: "Where communication meets data: audience insights and engagement reporting.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=social%20media%20analytics%20intern" },
+  { cat: "Data Science", title: "Data Analyst, Entry Level", desc: "SQL, Python, and dashboards for entry-level analyst roles.", loc: "Remote / Various", url: "https://www.indeed.com/jobs?q=entry+level+data+analyst" },
+
+  // Communication
+  { cat: "Communication", title: "Communications / PR Intern", desc: "Writing, media relations, and campaign work for companies and nonprofits.", loc: "Santa Barbara, CA", url: "https://www.indeed.com/jobs?q=communications+intern&l=Santa+Barbara%2C+CA" },
+  { cat: "Communication", title: "Marketing & Social Media Coordinator", desc: "Part-time and internship roles managing brand social accounts.", loc: "Remote", url: "https://www.indeed.com/jobs?q=social+media+intern&l=Remote" },
+  { cat: "Communication", title: "Content Writer / Copywriting Intern", desc: "Blog, newsletter, and social copy for brands.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=content%20writer%20intern&f_WT=2" },
+  { cat: "Communication", title: "Santa Barbara Marketing & Comms Jobs", desc: "Local roles near campus. Good for part-time work during the school year.", loc: "Santa Barbara / Goleta", url: "https://www.indeed.com/jobs?q=marketing+communications&l=Goleta%2C+CA" },
+
+  // Rocklin / Sacramento
+  { cat: "Rocklin / Sacramento", title: "Marketing & Social Media Internships, Rocklin", desc: "Local opportunities near home for summer or breaks.", loc: "Rocklin, CA", url: "https://www.indeed.com/jobs?q=marketing+intern&l=Rocklin%2C+CA" },
+  { cat: "Rocklin / Sacramento", title: "Sacramento Kings & Golden 1 Center", desc: "Sports and entertainment roles in the Sacramento area.", loc: "Sacramento, CA", url: "https://www.linkedin.com/jobs/search/?keywords=sports%20intern&location=Sacramento%2C%20California" },
+  { cat: "Rocklin / Sacramento", title: "Sacramento River Cats (MiLB)", desc: "Minor league baseball social, media, and game-day internships.", loc: "West Sacramento, CA", url: "https://www.milb.com/sacramento/team/careers" },
+  { cat: "Rocklin / Sacramento", title: "Sacramento Republic FC", desc: "Soccer club roles in media, marketing, and social.", loc: "Sacramento, CA", url: "https://www.sacrepublicfc.com/" },
+  { cat: "Rocklin / Sacramento", title: "Roseville / Rocklin Local Jobs", desc: "Part-time and summer work close to home.", loc: "Roseville / Rocklin, CA", url: "https://www.indeed.com/jobs?q=social+media&l=Roseville%2C+CA" },
+  { cat: "Rocklin / Sacramento", title: "Sacramento Tech & Data Roles", desc: "Data and tech internships in the Sacramento region.", loc: "Sacramento, CA", url: "https://www.linkedin.com/jobs/search/?keywords=data%20intern&location=Sacramento%2C%20California" },
+
+  // Remote
+  { cat: "Remote", title: "Remote Social Media Internships", desc: "Work from anywhere. Great for fitting around your class schedule.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=social%20media%20intern&f_WT=2" },
+  { cat: "Remote", title: "Remote Data / Analytics Internships", desc: "Remote-friendly analytics and data roles for students.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=data%20intern&f_WT=2" },
+  { cat: "Remote", title: "Remote Sports Media Roles", desc: "Sports content, writing, and social roles you can do from anywhere.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=sports%20media&f_WT=2" },
+  { cat: "Remote", title: "Remote Community Manager (Gaming / Fandom)", desc: "Moderate and grow online communities. Pokémon GO fans would be a natural fit.", loc: "Remote", url: "https://www.linkedin.com/jobs/search/?keywords=community%20manager&f_WT=2" },
+  { cat: "Remote", title: "Remote Internships on Handshake", desc: "Filter Handshake by remote and internship to see roles posted for UCSB students.", loc: "Remote", url: "https://ucsb.joinhandshake.com/" }
+];
+
+// ---------- SCHOLARSHIP SEARCH ENGINES (purple buttons) ----------
+const schLinks = [
+  { name: "UCSB Scholarship Search", url: "https://www.finaid.ucsb.edu/" },
+  { name: "UCSB Financial Aid", url: "https://www.finaid.ucsb.edu/" },
+  { name: "Scholarships.com", url: "https://www.scholarships.com/" },
+  { name: "Fastweb", url: "https://www.fastweb.com/" },
+  { name: "Bold.org", url: "https://bold.org/scholarships/" },
+  { name: "Scholarship America", url: "https://scholarshipamerica.org/" },
+  { name: "Cappex / Niche", url: "https://www.niche.com/colleges/scholarships/" },
+  { name: "CSAC (Cal Grants)", url: "https://www.csac.ca.gov/" },
+  { name: "FAFSA / CA Dream Act", url: "https://studentaid.gov/h/apply-for-aid/fafsa" }
+];
+
+// ---------- SCHOLARSHIP LISTINGS ----------
+// deadline format: "YYYY-MM-DD" or "Rolling" or "Varies". Verify on the official site!
+const scholarships = [
+  // Major-based: Communication / Media
+  { cat: "Communication & Media", title: "UCSB Communication Dept Awards", desc: "Departmental scholarships and awards for Communication majors. Check the department site and email advisors.", loc: "UCSB", deadline: "Varies", url: "https://www.comm.ucsb.edu/" },
+  { cat: "Communication & Media", title: "Broadcast Education Association (BEA) Scholarships", desc: "Awards for students in broadcasting and electronic media.", loc: "National", deadline: "Varies", url: "https://www.beaweb.org/" },
+  { cat: "Communication & Media", title: "Radio Television Digital News Foundation (RTDNF)", desc: "Scholarships for students pursuing broadcast and digital journalism.", loc: "National", deadline: "Varies", url: "https://www.rtdnf.org/" },
+  { cat: "Communication & Media", title: "Associated Press Sports Editors (APSE) Student Programs", desc: "Sports media pipeline for student journalists and creators.", loc: "National", deadline: "Varies", url: "https://apse.com/" },
+  { cat: "Communication & Media", title: "National Sports Media Association Scholarships", desc: "Awards tied to sports media and journalism.", loc: "National", deadline: "Varies", url: "https://www.nssafame.com/" },
+  { cat: "Communication & Media", title: "Society of Professional Journalists (SPJ) Awards", desc: "Scholarships and fellowships for student journalists.", loc: "National", deadline: "Varies", url: "https://www.spj.org/" },
+  { cat: "Communication & Media", title: "Public Relations Society of America (PRSA) Foundation", desc: "Scholarships for PR and communications students.", loc: "National", deadline: "Varies", url: "https://www.prsafoundation.org/" },
+  { cat: "Communication & Media", title: "AAF (American Advertising Federation) Scholarships", desc: "Awards for marketing, advertising, and creative students.", loc: "National", deadline: "Varies", url: "https://www.aaf.org/" },
+
+  // Major-based: Data Science / STEM
+  { cat: "Data Science & STEM", title: "UCSB Statistics & Applied Probability Awards", desc: "Department awards for stats and data students.", loc: "UCSB", deadline: "Varies", url: "https://www.pstat.ucsb.edu/" },
+  { cat: "Data Science & STEM", title: "Google Student Scholarships", desc: "Scholarships for students in computing and technology.", loc: "National", deadline: "Varies", url: "https://buildyourfuture.withgoogle.com/scholarships" },
+  { cat: "Data Science & STEM", title: "Microsoft Scholarships", desc: "Awards for students pursuing computer science and related STEM fields.", loc: "National", deadline: "Varies", url: "https://careers.microsoft.com/v2/global/en/universityinternship" },
+  { cat: "Data Science & STEM", title: "SWE / NSBE / SHPE Society Scholarships", desc: "Professional society awards for engineering and tech students.", loc: "National", deadline: "Varies", url: "https://swe.org/scholarships/" },
+  { cat: "Data Science & STEM", title: "Palantir Women in Tech / Opportunity Scholarships", desc: "Tech industry programs that fund students.", loc: "National", deadline: "Varies", url: "https://www.palantir.com/careers/students/" },
+  { cat: "Data Science & STEM", title: "American Statistical Association (ASA) Awards", desc: "Scholarships and travel awards for statistics and data students.", loc: "National", deadline: "Varies", url: "https://www.amstat.org/" },
+  { cat: "Data Science & STEM", title: "INFORMS / Sports Analytics Awards", desc: "Analytics and operations research scholarships; good fit for sports analytics.", loc: "National", deadline: "Varies", url: "https://www.informs.org/" },
+
+  // Sports
+  { cat: "Sports", title: "Women's Sports Foundation Scholarships", desc: "Programs supporting athletes and sports professionals.", loc: "National", deadline: "Varies", url: "https://www.womenssportsfoundation.org/" },
+  { cat: "Sports", title: "Sports Business Journal / Sports Business Student Awards", desc: "Awards and fellowships for students pursuing sports business and media.", loc: "National", deadline: "Varies", url: "https://www.sportsbusinessjournal.com/" },
+  { cat: "Sports", title: "NCAA Postgraduate & Student Programs", desc: "Awards tied to collegiate sports and leadership.", loc: "National", deadline: "Varies", url: "https://www.ncaa.org/sports/2014/10/6/student-athlete-scholarships.aspx" },
+  { cat: "Sports", title: "Sacramento Kings Foundation Scholarships", desc: "Local scholarships from the Sacramento Kings community programs.", loc: "Sacramento, CA", deadline: "Varies", url: "https://www.nba.com/kings/community" },
+
+  // California / UC
+  { cat: "California & UC", title: "Cal Grant", desc: "State aid for eligible California residents. Requires FAFSA or CA Dream Act application.", loc: "California", deadline: "2026-03-02", url: "https://www.csac.ca.gov/cal-grants" },
+  { cat: "California & UC", title: "UC Blue and Gold Opportunity Plan", desc: "Covers systemwide tuition for eligible California students with lower family incomes.", loc: "UC System", deadline: "Rolling", url: "https://admission.universityofcalifornia.edu/tuition-financial-aid/types-of-aid/blue-and-gold-opportunity-plan.html" },
+  { cat: "California & UC", title: "UC Santa Barbara Gaucho Scholarships", desc: "Institutional scholarships. Fill out the general scholarship application if available.", loc: "UCSB", deadline: "Varies", url: "https://www.finaid.ucsb.edu/" },
+  { cat: "California & UC", title: "Placer County / Rocklin Community Scholarships", desc: "Local scholarships from Rocklin and Placer County foundations, Rotary, and community organizations.", loc: "Rocklin, CA", deadline: "Varies", url: "https://www.placercf.org/" },
+  { cat: "California & UC", title: "Rocklin High / Alumni Scholarships", desc: "If you graduated from a Rocklin school, check alumni foundations and your old counselor's office.", loc: "Rocklin, CA", deadline: "Varies", url: "https://www.rocklinusd.org/" },
+  { cat: "California & UC", title: "California Community Foundation Scholarships", desc: "Statewide scholarships for California students.", loc: "California", deadline: "Varies", url: "https://www.calfund.org/" },
+
+  // Broad / merit / loose connections
+  { cat: "Merit & Broad", title: "Gates Scholarship", desc: "Full-ride scholarship for outstanding minority students from low-income households. Check eligibility.", loc: "National", deadline: "Varies", url: "https://www.thegatesscholarship.org/" },
+  { cat: "Merit & Broad", title: "Coca-Cola Scholars Program", desc: "Merit-based awards for leadership and service. Primarily for high school seniors, so check eligibility.", loc: "National", deadline: "Varies", url: "https://www.coca-colascholarsfoundation.org/" },
+  { cat: "Merit & Broad", title: "Jack Kent Cooke Foundation Scholarships", desc: "Awards for high-achieving students with financial need, including transfer students.", loc: "National", deadline: "Varies", url: "https://www.jkcf.org/" },
+  { cat: "Merit & Broad", title: "Horatio Alger Scholarship", desc: "Need-based awards for students who've overcome adversity.", loc: "National", deadline: "Varies", url: "https://scholars.horatioalger.org/" },
+  { cat: "Merit & Broad", title: "Bold.org Monthly & No-Essay Scholarships", desc: "Many quick-apply scholarships. Even small ones add up.", loc: "National", deadline: "Rolling", url: "https://bold.org/scholarships/" },
+  { cat: "Merit & Broad", title: "Niche $2,000 No-Essay Scholarship", desc: "Easy sweepstakes-style entry. Low effort, worth a shot.", loc: "National", deadline: "Rolling", url: "https://www.niche.com/colleges/scholarships/" },
+  { cat: "Merit & Broad", title: "Fastweb Matched Scholarships", desc: "Create a profile to be matched with scholarships you qualify for.", loc: "National", deadline: "Rolling", url: "https://www.fastweb.com/" },
+  { cat: "Merit & Broad", title: "Scholarships.com Matching Tool", desc: "Large database searchable by major, location, and background.", loc: "National", deadline: "Rolling", url: "https://www.scholarships.com/" },
+
+  // Gaming / creative / loose connections
+  { cat: "Gaming & Creative", title: "Gamer Scholarships (Overview)", desc: "Scholarships from esports and gaming organizations. Your Pokémon GO involvement could fit essay prompts.", loc: "National", deadline: "Varies", url: "https://bold.org/scholarships/by-interest/gaming-scholarships/" },
+  { cat: "Gaming & Creative", title: "Video Creator / Content Creator Scholarships", desc: "Awards for students who make videos, streams, or social content.", loc: "National", deadline: "Varies", url: "https://bold.org/scholarships/by-interest/" },
+  { cat: "Gaming & Creative", title: "Sports Fandom & Fan Essay Scholarships", desc: "Essay-based awards tied to sports passion and fandom.", loc: "National", deadline: "Varies", url: "https://bold.org/scholarships/by-interest/" },
+
+  // Community / service / identity
+  { cat: "Service & Community", title: "Volunteer & Community Service Scholarships", desc: "Awards for students with a history of volunteering. Beach cleanups in IV count.", loc: "National", deadline: "Varies", url: "https://bold.org/scholarships/by-interest/community-service-scholarships/" },
+  { cat: "Service & Community", title: "First-Generation College Student Scholarships", desc: "If you're a first-gen student, many awards target you specifically.", loc: "National", deadline: "Varies", url: "https://bold.org/scholarships/by-interest/first-generation-college-student-scholarships/" },
+  { cat: "Service & Community", title: "Rotary Club Scholarships (Rocklin / Santa Barbara)", desc: "Local Rotary clubs often offer scholarships to community students.", loc: "Local", deadline: "Varies", url: "https://www.rotary.org/en/our-programs/scholarships" },
+  { cat: "Service & Community", title: "Kiwanis / Lions Club Scholarships", desc: "Local service clubs offer awards, often with simple applications.", loc: "Local", deadline: "Varies", url: "https://www.kiwanis.org/" }
+];
+
+// ---------- POKEMON GO TICKER (static fallback) ----------
+const pogoFallback = [
+  { text: "🔴 Current Events & Raids", url: "https://leekduck.com/events/" },
+  { text: "⭐ Community Day Info", url: "https://leekduck.com/communityday/" },
+  { text: "⚔️ Current Raid Bosses", url: "https://leekduck.com/boss/" },
+  { text: "🥚 Egg Hatch Pools", url: "https://leekduck.com/eggs/" },
+  { text: "🔥 Research & Rewards", url: "https://leekduck.com/research/" },
+  { text: "🏆 GO Battle League", url: "https://leekduck.com/events/" },
+  { text: "🌟 Shiny Pokémon List", url: "https://leekduck.com/shiny/" },
+  { text: "🎟️ Pokémon GO Fest & Special Events", url: "https://pokemongolive.com/en/events/" },
+  { text: "📰 Official Pokémon GO News", url: "https://pokemongolive.com/en/post/" },
+  { text: "🗺️ Nearby Raids & Community Map", url: "https://thesilphroad.com/" }
+];
+
+/* =====================================================
+   AUTOMATION SETTINGS
+   ===================================================== */
+
+// 1) Written daily at 8am by the GitHub Action (see pogo.json setup).
+const LOCAL_POGO_FILE = "pogo.json";
+
+// 2) Live feed fallback (community scraper of Leek Duck). May be unavailable.
+const LIVE_POGO_FEED = "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.json";
+
+/* =====================================================
+   RENDERING CODE (you shouldn't need to edit below)
+   ===================================================== */
+
+function renderEvents(list, containerId) {
+  const el = document.getElementById(containerId);
+  el.innerHTML = list.map(e => `
+    <a class="event" href="${e.url}" target="_blank" rel="noopener">
+      <div class="date">${e.date}</div>
+      <div class="name">${e.name}</div>
+      <div class="meta">${e.meta}</div>
+    </a>`).join("");
+}
+
+function renderTicker(items) {
+  const html = items.map(p => `<a href="${p.url}" target="_blank" rel="noopener">${p.text}</a>`).join("");
+  // Duplicate so the scroll loops seamlessly
+  document.getElementById("ticker").innerHTML = html + html;
+}
+
+function renderLinkButtons(list, containerId) {
+  document.getElementById(containerId).innerHTML = list
+    .map(l => `<a href="${l.url}" target="_blank" rel="noopener">${l.name}</a>`).join("");
+}
+
+/* ---------- Generic filter + card renderer (jobs & scholarships) ---------- */
+function setupFilterList(items, filtersId, listId, extraBadge) {
+  let active = "All";
+  const filtersEl = document.getElementById(filtersId);
+  const listEl = document.getElementById(listId);
+
+  function draw() {
+    const cats = ["All", ...new Set(items.map(i => i.cat))];
+    filtersEl.innerHTML = cats.map(c =>
+      `<button class="chip ${c === active ? "active" : ""}" data-cat="${c}">${c}</button>`
+    ).join("");
+    filtersEl.querySelectorAll(".chip").forEach(btn => {
+      btn.addEventListener("click", () => { active = btn.dataset.cat; draw(); });
+    });
+
+    const shown = active === "All" ? items : items.filter(i => i.cat === active);
+    listEl.innerHTML = shown.map(i => `
+      <a class="job" href="${i.url}" target="_blank" rel="noopener">
+        <span class="tag">${i.cat}</span>${extraBadge ? extraBadge(i) : ""}
+        <h3>${i.title}</h3>
+        <p>${i.desc}</p>
+        <div class="loc">📍 ${i.loc}${i.deadline ? " • Deadline: " + i.deadline : ""}</div>
+      </a>`).join("");
+  }
+  draw();
+}
+
+// Badge that flags scholarships due within 30 days (auto, based on today's date)
+function deadlineBadge(s) {
+  if (!s.deadline || !/^\d{4}-\d{2}-\d{2}$/.test(s.deadline)) return "";
+  const days = Math.ceil((new Date(s.deadline + "T23:59:59") - new Date()) / 86400000);
+  if (days < 0) return `<span class="badge">Passed: check next cycle</span>`;
+  if (days <= 30) return `<span class="badge">Due in ${days} day${days === 1 ? "" : "s"}</span>`;
+  return "";
+}
+
+/* ---------- Pokemon GO: load daily file, then live feed, then fallback ---------- */
+function eventsToTicker(events) {
+  return events.slice(0, 20).map(e => ({
+    text: `🔴 ${e.name || e.title}${e.eventType ? " (" + e.eventType + ")" : ""}`,
+    url: e.link || e.url || "https://leekduck.com/events/"
+  }));
+}
+
+async function loadPogo() {
+  // Try the file refreshed every morning by GitHub Actions
+  try {
+    const r = await fetch(LOCAL_POGO_FILE, { cache: "no-store" });
+    if (r.ok) {
+      const data = await r.json();
+      if (Array.isArray(data) && data.length) {
+        renderTicker(eventsToTicker(data).concat(pogoFallback.slice(0, 4)));
+        return;
+      }
+    }
+  } catch (e) { /* fall through */ }
+
+  // Try the live community feed
+  try {
+    const r = await fetch(LIVE_POGO_FEED, { cache: "no-store" });
+    if (r.ok) {
+      const data = await r.json();
+      if (Array.isArray(data) && data.length) {
+        renderTicker(eventsToTicker(data).concat(pogoFallback.slice(0, 4)));
+        return;
+      }
+    }
+  } catch (e) { /* fall through */ }
+
+  // Static fallback
+  renderTicker(pogoFallback);
+}
+
+/* ---------- Header date stamp ---------- */
+function renderStamp() {
+  const now = new Date();
+  const d = now.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+  const t = now.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
+  document.getElementById("stamp").innerHTML = `${d}<br>Loaded ${t}`;
+}
+
+// ---------- Initial render ----------
+renderStamp();
+renderEvents(ivEvents, "ivEvents");
+renderEvents(ucsbEvents, "ucsbEvents");
+renderLinkButtons(quickLinks, "quickLinks");
+renderLinkButtons(employerLinks, "employerLinks");
+renderLinkButtons(schLinks, "schLinks");
+setupFilterList(jobs, "filters", "jobs");
+setupFilterList(scholarships, "schFilters", "schList", deadlineBadge);
+loadPogo();
+</script>
+
+</body>
+</html>
