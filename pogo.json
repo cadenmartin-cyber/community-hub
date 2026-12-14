@@ -1,34 +1,5 @@
 [
     {
-        "eventID": "pokemonspotlighthour2026-12-10",
-        "name": "Starly Spotlight Hour",
-        "eventType": "pokemon-spotlight-hour",
-        "heading": "Pokémon Spotlight Hour",
-        "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
-        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "spotlight": {
-                "name": "Starly",
-                "canBeShiny": true,
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
-                "bonus": "2× Catch Stardust",
-                "list": [
-                    {
-                        "name": "Starly",
-                        "canBeShiny": true,
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": true,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
         "eventID": "december-communityday2026",
         "name": "December Community Day 2026",
         "eventType": "community-day",
