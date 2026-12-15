@@ -6,8 +6,8 @@
         "heading": "Community Day",
         "link": "https://leekduck.com/events/december-communityday2026/",
         "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-12-december-communityday2026/december-2026-community-day.jpg",
-        "start": "2026-12-12T14:00:00.000",
-        "end": "2026-12-13T17:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "communityday": {
                 "spawns": [
@@ -1080,17 +1080,249 @@
     },
     {
         "eventID": "january-communitydayclassic2027",
-        "name": "January Community Day Classic",
+        "name": "Treecko Community Day Classic",
         "eventType": "community-day",
         "heading": "Community Day",
         "link": "https://leekduck.com/events/january-communitydayclassic2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
         "start": "2027-01-02T14:00:00.000",
         "end": "2027-01-02T17:00:00.000",
         "extraData": {
+            "communityday": {
+                "spawns": [
+                    {
+                        "name": "Treecko",
+                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png"
+                    }
+                ],
+                "bonuses": [
+                    {
+                        "text": "Increased Spawns",
+                        "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png"
+                    },
+                    {
+                        "text": "3x Catch XP",
+                        "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png"
+                    },
+                    {
+                        "text": "3-hour Incense*",
+                        "image": "https://cdn.leekduck.com/assets/img/events/bonuses/incense.png"
+                    },
+                    {
+                        "text": "1-hour Lures**",
+                        "image": "https://cdn.leekduck.com/assets/img/events/bonuses/lure.png"
+                    }
+                ],
+                "bonusDisclaimers": [
+                    "* Incense activated during the event lasts for three hours. This excludes Daily Adventure Incense.",
+                    "** The one-hour Lure Module bonus runs from 2:00 p.m. to 9:00 p.m. local time."
+                ],
+                "shinies": [
+                    {
+                        "name": "Treecko",
+                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00_shiny.png"
+                    },
+                    {
+                        "name": "Grovyle",
+                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_253_00_shiny.png"
+                    },
+                    {
+                        "name": "Sceptile",
+                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_254_00_shiny.png"
+                    }
+                ],
+                "specialresearch": [
+                    {
+                        "name": "Treecko Community Day Classic (1/3)",
+                        "step": 1,
+                        "tasks": [
+                            {
+                                "text": "Catch 3 Pokémon",
+                                "reward": {
+                                    "text": "Treecko",
+                                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                                }
+                            },
+                            {
+                                "text": "Catch 5 Pokémon",
+                                "reward": {
+                                    "text": "Treecko",
+                                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                                }
+                            },
+                            {
+                                "text": "Catch 10 Pokémon",
+                                "reward": {
+                                    "text": "Treecko",
+                                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                                }
+                            },
+                            {
+                                "text": "Make 7 Nice Throws",
+                                "reward": {
+                                    "text": "Ultra Ball ×20",
+                                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                                }
+                            },
+                            {
+                                "text": "Make 5 Great Throws",
+                                "reward": {
+                                    "text": "Lucky Egg ×1",
+                                    "image": "https://cdn.leekduck.com/assets/img/items/Lucky%20Egg.png"
+                                }
+                            },
+                            {
+                                "text": "Make 5 Curveball Throws",
+                                "reward": {
+                                    "text": "Incense ×1",
+                                    "image": "https://cdn.leekduck.com/assets/img/items/Incense.png"
+                                }
+                            }
+                        ],
+                        "rewards": [
+                            {
+                                "text": "Treecko",
+                                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                            },
+                            {
+                                "text": "×50",
+                                "image": "https://cdn.leekduck.com/assets/img/candy/regular/252.png"
+                            },
+                            {
+                                "text": "×5",
+                                "image": "https://cdn.leekduck.com/assets/img/candy/xl/252.png"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Treecko Community Day Classic (2/3)",
+                        "step": 2,
+                        "tasks": [
+                            {
+                                "text": "Catch 3 Pokémon",
+                                "reward": {
+                                    "text": "Treecko",
+                                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                                }
+                            },
+                            {
+                                "text": "Catch 5 Pokémon",
+                                "reward": {
+                                    "text": "Treecko",
+                                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                                }
+                            },
+                            {
+                                "text": "Catch 10 Pokémon",
+                                "reward": {
+                                    "text": "Grovyle",
+                                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_253_00.png"
+                                }
+                            },
+                            {
+                                "text": "Use 3 Berries to help catch Pokémon",
+                                "reward": {
+                                    "text": "Ultra Ball ×20",
+                                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                                }
+                            },
+                            {
+                                "text": "Use 5 Berries to help catch Pokémon",
+                                "reward": {
+                                    "text": "Charged TM ×1",
+                                    "image": "https://cdn.leekduck.com/assets/img/items/Charged%20TM.png"
+                                }
+                            },
+                            {
+                                "text": "Use 7 Berries to help catch Pokémon",
+                                "reward": {
+                                    "text": "Silver Pinap Berry ×3",
+                                    "image": "https://cdn.leekduck.com/assets/img/items/Silver%20Pinap%20Berry.png"
+                                }
+                            }
+                        ],
+                        "rewards": [
+                            {
+                                "text": "Treecko",
+                                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                            },
+                            {
+                                "text": "×7500",
+                                "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+                            },
+                            {
+                                "text": "×3",
+                                "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy.png"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Treecko Community Day Classic (3/3)",
+                        "step": 3,
+                        "tasks": [
+                            {
+                                "text": "Catch 3 Pokémon",
+                                "reward": {
+                                    "text": "Treecko",
+                                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                                }
+                            },
+                            {
+                                "text": "Catch 5 Pokémon",
+                                "reward": {
+                                    "text": "Treecko",
+                                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                                }
+                            },
+                            {
+                                "text": "Catch 10 Pokémon",
+                                "reward": {
+                                    "text": "Sceptile",
+                                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_254_00.png"
+                                }
+                            },
+                            {
+                                "text": "Spin 3 PokéStops or Gyms",
+                                "reward": {
+                                    "text": "Ultra Ball ×20",
+                                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                                }
+                            },
+                            {
+                                "text": "Spin 5 PokéStops or Gyms",
+                                "reward": {
+                                    "text": "Rocket Radar ×1",
+                                    "image": "https://cdn.leekduck.com/assets/img/items/Rocket%20Radar.png"
+                                }
+                            },
+                            {
+                                "text": "Explore 1 km",
+                                "reward": {
+                                    "text": "Premium Battle Pass ×1",
+                                    "image": "https://cdn.leekduck.com/assets/img/items/Premium%20Battle%20Pass.png"
+                                }
+                            }
+                        ],
+                        "rewards": [
+                            {
+                                "text": "Treecko",
+                                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                            },
+                            {
+                                "text": "10000 XP",
+                                "image": "https://cdn.leekduck.com/assets/img/icons/xp.png"
+                            },
+                            {
+                                "text": "×1",
+                                "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy%20XL.png"
+                            }
+                        ]
+                    }
+                ]
+            },
             "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
+                "hasSpawns": true,
+                "hasFieldResearchTasks": true
             }
         }
     },
