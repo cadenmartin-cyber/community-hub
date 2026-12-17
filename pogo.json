@@ -1,61 +1,13 @@
 [
     {
-        "eventID": "pokemon-champions-celebration-event-2026",
-        "name": "Pokémon Champions Celebration Event 2026",
-        "eventType": "event",
-        "heading": "Event",
-        "link": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "generic": {
-                "hasSpawns": true,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
-        "eventID": "max-mondays-2026-12-14",
-        "name": "Dynamax Eevee during Max Monday",
-        "eventType": "max-mondays",
-        "heading": "Max Mondays",
-        "link": "https://leekduck.com/events/max-mondays-2026-12-14/",
-        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
-        "eventID": "gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition",
-        "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
-        "eventType": "go-battle-league",
-        "heading": "GO Battle League",
-        "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-        "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-        "start": "2026-12-08T21:00:00.000Z",
-        "end": "2026-12-15T21:00:00.000Z",
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
         "eventID": "mega-gengar-in-mega-raids-december-2026",
         "name": "Mega Gengar in Mega Raids",
         "eventType": "raid-battles",
         "heading": "Raid Battles",
         "link": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
         "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-        "start": "2026-12-09T06:00:00.000",
-        "end": "2026-12-15T22:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "raidbattles": {
                 "bosses": [
@@ -89,8 +41,8 @@
         "heading": "Raid Battles",
         "link": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
         "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-        "start": "2026-12-09T06:00:00.000",
-        "end": "2026-12-15T22:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "raidbattles": {
                 "bosses": [
@@ -183,8 +135,8 @@
         "heading": "Raid Hour",
         "link": "https://leekduck.com/events/raidhour20261216/",
         "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-        "start": "2026-12-16T18:00:00.000",
-        "end": "2026-12-16T19:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "generic": {
                 "hasSpawns": false,
