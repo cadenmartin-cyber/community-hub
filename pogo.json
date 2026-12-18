@@ -1,158 +1,13 @@
 [
     {
-        "eventID": "mega-gengar-in-mega-raids-december-2026",
-        "name": "Mega Gengar in Mega Raids",
-        "eventType": "raid-battles",
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "name": "Mega Gengar",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51.png",
-                        "canBeShiny": true
-                    }
-                ],
-                "shinies": [
-                    {
-                        "name": "Gengar",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_00_shiny.png"
-                    },
-                    {
-                        "name": "Mega Gengar",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51_shiny.png"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
-        "eventID": "pokemon-champions-celebration-5-star-raid-battles-december-2026",
-        "name": "Pokémon Champions Celebration 5-star Raid Battles",
-        "eventType": "raid-battles",
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "name": "Latias",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png",
-                        "canBeShiny": true
-                    },
-                    {
-                        "name": "Latios",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png",
-                        "canBeShiny": true
-                    },
-                    {
-                        "name": "Heatran",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00.png",
-                        "canBeShiny": true
-                    },
-                    {
-                        "name": "Cobalion",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png",
-                        "canBeShiny": true
-                    },
-                    {
-                        "name": "Terrakion",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00.png",
-                        "canBeShiny": true
-                    },
-                    {
-                        "name": "Virizion",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png",
-                        "canBeShiny": true
-                    },
-                    {
-                        "name": "Regieleki",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
-                        "canBeShiny": true
-                    },
-                    {
-                        "name": "Regidrago",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-                        "canBeShiny": true
-                    }
-                ],
-                "shinies": [
-                    {
-                        "name": "Latias",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png"
-                    },
-                    {
-                        "name": "Latios",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png"
-                    },
-                    {
-                        "name": "Heatran",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00_shiny.png"
-                    },
-                    {
-                        "name": "Cobalion",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00_shiny.png"
-                    },
-                    {
-                        "name": "Terrakion",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00_shiny.png"
-                    },
-                    {
-                        "name": "Virizion",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00_shiny.png"
-                    },
-                    {
-                        "name": "Regieleki",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.s.icon.png"
-                    },
-                    {
-                        "name": "Regidrago",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.s.icon.png"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
-        "eventID": "raidhour20261216",
-        "name": "Ho-Oh Raid Hour",
-        "eventType": "raid-hour",
-        "heading": "Raid Hour",
-        "link": "https://leekduck.com/events/raidhour20261216/",
-        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
         "eventID": "minior-showers-geminids-2026",
         "name": "Minior Showers: Geminids 2026",
         "eventType": "event",
         "heading": "Event",
         "link": "https://leekduck.com/events/minior-showers-geminids-2026/",
         "image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
-        "start": "2026-12-11T17:00:00.000",
-        "end": "2026-12-16T23:59:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "generic": {
                 "hasSpawns": true,
@@ -167,8 +22,8 @@
         "heading": "Pokémon Spotlight Hour",
         "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
         "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-        "start": "2026-12-17T18:00:00.000",
-        "end": "2026-12-17T19:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "spotlight": {
                 "name": "Bergmite",
@@ -567,7 +422,7 @@
         "heading": "Timed Research",
         "link": "https://leekduck.com/events/duolingo-timed-research-2026/",
         "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
-        "start": "2026-11-17T10:00:00.000",
+        "start": "2026-11-17T01:00:00.000Z",
         "end": "2026-12-31T23:59:00.000",
         "extraData": {
             "generic": {
@@ -1065,12 +920,12 @@
         }
     },
     {
-        "eventID": "super-mega-raid-day-january-2027",
-        "name": "Super Mega Raid Day",
+        "eventID": "froslass-super-mega-raid-day-2027",
+        "name": "Froslass Super Mega Raid Day",
         "eventType": "raid-day",
         "heading": "Raid Day",
-        "link": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "link": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
         "start": "2027-01-09T14:00:00.000",
         "end": "2027-01-09T17:00:00.000",
         "extraData": {
@@ -1487,6 +1342,22 @@
             },
             "generic": {
                 "hasSpawns": true,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "gigantamax-inteleon-max-battle-day-makeup",
+        "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+        "eventType": "max-battles",
+        "heading": "Max Battles",
+        "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-battle-day-makeup.jpg",
+        "start": "2027-01-17T14:00:00.000",
+        "end": "2027-01-17T17:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
                 "hasFieldResearchTasks": false
             }
         }
