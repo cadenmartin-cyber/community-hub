@@ -1,21 +1,5 @@
 [
     {
-        "eventID": "clone-special-raid-day-2026",
-        "name": "Clone Special Raid Day",
-        "eventType": "raid-day",
-        "heading": "Raid Day",
-        "link": "https://leekduck.com/events/clone-special-raid-day-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
         "eventID": "choose-your-path-daydream-destinations-2026-12-15",
         "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
         "eventType": "choose-your-path",
@@ -1456,12 +1440,12 @@
         }
     },
     {
-        "eventID": "max-battle-day-january-2027",
-        "name": "Max Battle Day",
+        "eventID": "gigantamax-toxtricity-max-battle-day-2027",
+        "name": "Gigantamax Toxtricity Max Battle Day",
         "eventType": "max-battles",
         "heading": "Max Battles",
-        "link": "https://leekduck.com/events/max-battle-day-january-2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "link": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
         "start": "2027-01-23T14:00:00.000",
         "end": "2027-01-23T17:00:00.000",
         "extraData": {
