@@ -1,45 +1,13 @@
 [
     {
-        "eventID": "choose-your-path-daydream-destinations-2026-12-15",
-        "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-        "eventType": "choose-your-path",
-        "heading": "Choose Your Path",
-        "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-        "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
-        "eventID": "max-mondays-2026-12-21",
-        "name": "Dynamax Alolan Sandshrew during Max Monday",
-        "eventType": "max-mondays",
-        "heading": "Max Mondays",
-        "link": "https://leekduck.com/events/max-mondays-2026-12-21/",
-        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
         "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition",
         "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
         "eventType": "go-battle-league",
         "heading": "GO Battle League",
         "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
         "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-        "start": "2026-12-15T21:00:00.000Z",
-        "end": "2026-12-22T21:00:00.000Z",
+        "start": null,
+        "end": null,
         "extraData": {
             "generic": {
                 "hasSpawns": false,
@@ -54,8 +22,8 @@
         "heading": "Raid Battles",
         "link": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
         "image": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
-        "start": "2026-12-16T06:00:00.000",
-        "end": "2026-12-22T22:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "raidbattles": {
                 "bosses": [
@@ -85,8 +53,8 @@
         "heading": "Raid Battles",
         "link": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
         "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-        "start": "2026-12-16T06:00:00.000",
-        "end": "2026-12-22T22:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "raidbattles": {
                 "bosses": [
