@@ -1,21 +1,5 @@
 [
     {
-        "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition",
-        "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-        "eventType": "go-battle-league",
-        "heading": "GO Battle League",
-        "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-        "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
         "eventID": "ho-oh-in-5-star-raid-battles-december-2026",
         "name": "Ho-Oh in 5-star Raid Battles",
         "eventType": "raid-battles",
@@ -88,8 +72,8 @@
         "heading": "Raid Hour",
         "link": "https://leekduck.com/events/raidhour20261223/",
         "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-        "start": "2026-12-23T18:00:00.000",
-        "end": "2026-12-23T19:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "generic": {
                 "hasSpawns": false,
