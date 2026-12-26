@@ -1,29 +1,13 @@
 [
     {
-        "eventID": "raidhour20261223",
-        "name": "Lugia Raid Hour",
-        "eventType": "raid-hour",
-        "heading": "Raid Hour",
-        "link": "https://leekduck.com/events/raidhour20261223/",
-        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
         "eventID": "pokemonspotlighthour2026-12-24",
         "name": "Delibird Spotlight Hour",
         "eventType": "pokemon-spotlight-hour",
         "heading": "Pokémon Spotlight Hour",
         "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
         "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-        "start": "2026-12-24T18:00:00.000",
-        "end": "2026-12-24T19:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "spotlight": {
                 "name": "Delibird",
