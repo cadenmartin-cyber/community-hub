@@ -1,21 +1,5 @@
 [
     {
-        "eventID": "chingling-hatch-day-2026",
-        "name": "Chingling Hatch Day",
-        "eventType": "event",
-        "heading": "Event",
-        "link": "https://leekduck.com/events/chingling-hatch-day-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            }
-        }
-    },
-    {
         "eventID": "winter-holiday-2026",
         "name": "Winter Holiday 2026",
         "eventType": "event",
