@@ -54,8 +54,8 @@
         "heading": "GO Battle League",
         "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
         "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
-        "start": "2026-12-22T21:00:00.000Z",
-        "end": "2026-12-29T21:00:00.000Z",
+        "start": null,
+        "end": null,
         "extraData": {
             "generic": {
                 "hasSpawns": false,
